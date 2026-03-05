@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://sap.github.io/ui5-tooling/schema/ui5.yaml.json
+
+specVersion: "4.0"
+metadata:
+  name: com.bmi.zbmubomupload
+type: application
+builder:
+  resources:
+    excludes:
+      - /test/**
+      - /localService/**
+  customTasks:
+    - name: deploy-to-abap
+      afterTask: generateCachebusterInfo
+      configuration:
+        target:
+          verbose: true
+          url: https://vhbghbd4ci.sap.bmigroup.com:4300
+          client: '300'
+        app:
+          name: ZBMU_BOM_UI
+          description: BOM Upload UI Application
+          package: ZBMU
+          transport: BD4K977855
+        exclude:
+          - /test/

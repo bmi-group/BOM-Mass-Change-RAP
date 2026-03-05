@@ -1,0 +1,2 @@
+sap.ui.define(["sap/fe/test/JourneyRunner","com/bmi/zbmubomupload/test/integration/pages/XLHeadList","com/bmi/zbmubomupload/test/integration/pages/XLHeadObjectPage"],function(e,t,a){"use strict";var i=new e({launchUrl:sap.ui.require.toUrl("com/bmi/zbmubomupload")+"/test/flp.html#app-preview",pages:{onTheXLHeadList:t,onTheXLHeadObjectPage:a},async:true});return i});
+//# sourceMappingURL=JourneyRunner.js.map

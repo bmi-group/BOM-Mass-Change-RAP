@@ -1,0 +1,2 @@
+sap.ui.define(["sap/fe/test/ListReport"],function(t){"use strict";var e={actions:{},assertions:{}};return new t({appId:"com.bmi.zbmubomupload",componentId:"XLHeadList",contextPath:"/XLHead"},e)});
+//# sourceMappingURL=XLHeadList.js.map
